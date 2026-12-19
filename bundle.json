@@ -1,0 +1,10 @@
+{
+  "version": 202612191641,
+  "url": "bundle.zip",
+  "sha256": "5c40e644b57a371c1bb9f4e3592fa2cf4606a1160053187ee9c5d5caeafe0afd",
+  "size": 48383442,
+  "note": "每日出图自动更新",
+  "built": "2026-12-19 16:41:38",
+  "images": 170,
+  "files": 347
+}
